@@ -1,0 +1,30 @@
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+**/secrets/
+**/private/
+**/wg0.conf
+**/krb5.keytab
+# Copias y datos reales
+*.sql.gz
+*.dump
+*.bak
+**/backups/
+**/logs/
+*.log
+# Máquinas virtuales y discos
+*.vdi
+*.vmdk
+*.ova
+*.iso
+# Archivos locales
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
