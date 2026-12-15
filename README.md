@@ -80,7 +80,8 @@ El laboratorio comparte un único anfitrión físico. Su alcance es la continuid
 - [Autenticación](diagrams/autenticacion.drawio)
 - [Copias y recuperación](diagrams/recuperacion.drawio)
 - [Infraestructura](docs/infraestructura.md) y [firewall](docs/firewall.md)
-- [Prototipo del portal](https://www.figma.com/design/SvYonPFyIKsQR6wEnaPF3x)
+- [Prototipo del portal en Figma](https://www.figma.com/design/SvYonPFyIKsQR6wEnaPF3x) · [Versión web navegable](https://alejandra221-svg.github.io/ResilientOffice/prototipo.html)
+- [Plan de validación](tests/plan-validacion.md)
 - [Galería de diagramas](docs/diagramas/)
 - [Presupuesto](docs/presupuesto.md), [mejoras futuras](docs/mejoras-futuras.md) y [referencias técnicas](docs/referencias.md)
 
