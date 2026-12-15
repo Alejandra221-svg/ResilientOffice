@@ -16,7 +16,7 @@ Laboratorio local de dos máquinas virtuales. Estimación de implantación para 
 | Electricidad del anfitrión | 43,2 kWh | 0,25 | 10,80 | Estimación: 20 W medios, 24 h/día, 90 días |
 | **Total estimado** | | | **2.321,75** | |
 
-El cálculo incluye el valor del trabajo aunque no exista una remuneración efectiva. La tarifa horaria, el consumo y el precio de electricidad son hipótesis presupuestarias, no mediciones ni tarifas contratadas. Los precios de los equipos son referencias comerciales consultadas el 15/12/2026, sujetas a variación y transporte. No incluye soporte posterior a las 99 horas planificadas.
+El cálculo incluye el valor del trabajo aunque no exista una remuneración efectiva. La tarifa horaria, el consumo y el precio de electricidad son hipótesis presupuestarias, no mediciones ni tarifas contratadas. Los importes de hardware son valores orientativos de planificación; las referencias comerciales deberán verificarse antes de adquirir los equipos. No se incluyen gastos de envío ni impuestos adicionales que pudieran corresponder. No incluye soporte posterior a las 99 horas planificadas.
 
 ## Coste del laboratorio académico
 
