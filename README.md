@@ -59,7 +59,7 @@ Los servicios se instalarán directamente en las dos máquinas virtuales. Docker
 | Mantenimiento y soporte | 12 | 9 |
 | **Total** | **12** | **99** |
 
-Las 30 tareas, dependencias, estimaciones y criterios de cierre se registran en [Jira](https://carolinacrease4.atlassian.net/issues?jql=project%20%3D%20ResilientOffice).
+Las 30 tareas, dependencias, estimaciones y criterios de cierre se registran en [Jira](https://carolinacrease4.atlassian.net/jira/software/projects/RO/boards/3).
 
 ## Estado actual
 
@@ -81,6 +81,8 @@ El laboratorio comparte un único anfitrión físico. Su alcance es la continuid
 - [Copias y recuperación](diagrams/recuperacion.drawio)
 - [Infraestructura](docs/infraestructura.md) y [firewall](docs/firewall.md)
 - [Prototipo del portal](https://www.figma.com/design/SvYonPFyIKsQR6wEnaPF3x)
+- [Galería de diagramas](docs/diagramas/)
+- [Presupuesto](docs/presupuesto.md), [mejoras futuras](docs/mejoras-futuras.md) y [referencias técnicas](docs/referencias.md)
 
 ## Organización
 
@@ -97,7 +99,7 @@ El laboratorio comparte un único anfitrión físico. Su alcance es la continuid
 ## Enlaces
 
 - [Presentación del proyecto](https://alejandra221-svg.github.io/ResilientOffice/)
-- [Seguimiento en Jira](https://carolinacrease4.atlassian.net/issues?jql=project%20%3D%20ResilientOffice)
+- [Seguimiento en Jira](https://carolinacrease4.atlassian.net/jira/software/projects/RO/boards/3)
 
 ## Seguridad del repositorio
 
