@@ -36,7 +36,7 @@ Los puertos LDAP de dominio no sustituyen LDAPS en la autenticación del portal.
 | wg0 | Resto | — | Denegar |
 | NAT | Conexiones nuevas entrantes | — | Denegar |
 
-MariaDB escucha únicamente en la interfaz local. La resolución del nombre del portal durante la prueba VPN se realiza en CLI01 mediante el fichero hosts, apuntando a 10.77.0.1, sin abrir DNS a través del túnel. El acceso a Netdata queda restringido al anfitrión administrativo.
+MariaDB escucha únicamente en la interfaz local. Para la prueba VPN, CLI01 resolverá `vpn.oficina.test` a 10.77.0.1 mediante el fichero hosts; el certificado TLS incluirá `portal.oficina.test` y `vpn.oficina.test`. No se abre DNS por el túnel. Se comprobará la ruta efectiva para excluir accesos por LAN. El acceso a Netdata queda restringido al anfitrión administrativo.
 
 ## Validación
 
